@@ -1,0 +1,20 @@
+[debug] [2026-12-22T21:30:38.689Z] ----------------------------------------------------------------------
+[debug] [2026-12-22T21:30:38.717Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\User\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-12-22T21:30:38.717Z] CLI Version:   16.0.1
+[debug] [2026-12-22T21:30:38.718Z] Platform:      win32
+[debug] [2026-12-22T21:30:38.718Z] Node Version:  v26.14.0
+[debug] [2026-12-22T21:30:38.718Z] Detected Agent: unknown
+[debug] [2026-12-22T21:30:38.720Z] Time:          Tue Dec 22 2026 18:30:38 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-22T21:30:38.721Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\User\Downloads\cadastur-turismo
+
