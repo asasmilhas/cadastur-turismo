@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "cadastur-turismo",
+  "private_key_id": "14faf97b4fcffa2345f4a6fd5fa215b3666903a7",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC7oYD5f7ru9/D9\nIpQNVR2dX9YdEPDxdg48SOv+JQfjp6nHWd3Mj8d0adHoNtNlptoYukKNOnfd6i/g\nUg2gIn1zPRfphVLHLuNmY0e1Qle3XGYZM7vGL6blnMrgeP00svxH3yl1NUw//cCe\nZp7wzuHHA7wbj30PfkkAxQ0p4RMbL+Qtt4TX8hL+O3Et0UrWtrTLrWimAx2Ih9BW\nRMt3lbi2GRYmwTU1zOmbBaWaf0K+psvJFD+1NQeieAm8hWrBA+NWUeQt3HNngVNC\nPLZxofZwU1orxlE5H9aNtrPyVy0VMPmcGO5bvG7sAkCl5UtFQMAmwaapHuiefNAb\n+RQFzZuVAgMBAAECggEAV2UsrAogyjpW17GJgIRK3QjMtJE1iWLR0qastZ4OBK4N\n2Ls1Ipk98C1yBlWzNb/4CliHszyupID2d+gATLyD7m9gefcNzZU7em938SfLr66s\nJ8T/C5sahAz6OoBggHF2LQv3RY7jy1Koq59lHQlgBNDqh3PYbqUF4APo077wpVJl\nlHr4uyLZl/hLuUsnsTG0AMgxLglwyCRQ3nBgarTFJAFSUeVRdGe1P0jILq5YQwSK\n3mL8O+VGUvbU3n8cA5e7BF1dgAmNy6cQywPgKoy9xk9VcyJDtN2xV7yZXWI/Su8E\nqj3Ea8nsAeme5UOE+fiyZEZmztXPvu9wILSlJVt8KQKBgQD4UUvBHJ1hZdb0SpGz\nCKzZuCPZPAwjT/OOOKXCu7se34yZZcmFtq3sKrMBe1R45CdtNDNsJ9Jqw7AEbb3K\nIErw/eoxtPer6ncu0O/3BGTMLfXCgRvQdz7urDQ1hJM+ijd7ldzoT9XjxTwHiHAo\nN8mSBKsDl0PEG/KFnJDjQxYhDwKBgQDBb4/u0dOOMsBnePhNHRN01+RzgJ6LpJGQ\n8McUcuIZfNykCq+izVJmoMucBmxT7khOVoCQM/U4WaF+2Pglca1vgGeMHkvMQi1p\nT2WT+23nS1Ri5Ww8buBERONHe18FsicZrh/bXS15/pcecHHhiwtuGHzj740HHjru\nVMO8ixfxGwKBgQDzua92EqTyRSfvTQWmyRwG8jLVdJehTUcLz9P6x5JJIjf5FCvx\nPzWEOQDLsoZdxepgyDy0qn1f50RrhF8k9f84fLCSK0JxDcf/PnpZZIme0nmGeHyZ\nZ4Fwd7si0EZJuxXsClLx/fI9Boj+B8+12dPRqx1DgAO2h4vJ0rtvJJiixwKBgEDf\nRFsonZWT6bkJ9eQOu0a1XNVrrkBQ2czNI0b1XGSF3o1ZVBv6Vgc7J+3UraHcSP2U\nvxsdgcD7NlEPPPF51VuOqatxQaRoEUi/KubdLLekKNHd9VWzLZ1XqQ2BD5YecESJ\ng/+SmTzPqCi6N0cX1aZ/qerbnOVlOwhQ/zANSeM/AoGAXxi9vUV5qHo3pfUdgqZP\nsBuIt0osTSzOB7/VHc0gUd/EJrZh338BKhplV4Q0liIGVXU6E2nRtzHUkg9q1bvc\nzL4STSeyyjbI6Pt9l0CM8fm8qt4/CSlPV5E71WeB7ILSjtd9SAHFOBwK7xnfFTEV\nFPBmxdpcLMgMVUtbl3a+eTI=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@cadastur-turismo.iam.gserviceaccount.com",
+  "client_id": "113288623140988986677",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40cadastur-turismo.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
